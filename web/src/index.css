@@ -1,0 +1,101 @@
+@import '~antd/dist/reset.css';
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+
+.dashboard-card {
+  margin-bottom: 16px;
+}
+
+.severity-critical {
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+.severity-high {
+  color: #ff7a45;
+  font-weight: bold;
+}
+
+.severity-medium {
+  color: #ffa940;
+}
+
+.severity-low {
+  color: #52c41a;
+}
+
+.severity-info {
+  color: #1890ff;
+}
+
+.status-completed {
+  color: #52c41a;
+}
+
+.status-running {
+  color: #1890ff;
+}
+
+.status-failed {
+  color: #ff4d4f;
+}
+
+.status-pending {
+  color: #faad14;
+}
+
+.scan-result-card {
+  margin-bottom: 8px;
+}
+
+.scan-result-card .ant-card-body {
+  padding: 12px;
+}
+
+.vulnerability-item {
+  padding: 8px;
+  margin-bottom: 8px;
+  border-left: 4px solid;
+  background-color: #fafafa;
+}
+
+.vulnerability-item.critical {
+  border-left-color: #ff4d4f;
+  background-color: #fff2f0;
+}
+
+.vulnerability-item.high {
+  border-left-color: #ff7a45;
+  background-color: #fff7e6;
+}
+
+.vulnerability-item.medium {
+  border-left-color: #ffa940;
+  background-color: #fffbe6;
+}
+
+.vulnerability-item.low {
+  border-left-color: #52c41a;
+  background-color: #f6ffed;
+}
+
+.vulnerability-item.info {
+  border-left-color: #1890ff;
+  background-color: #e6f7ff;
+}
